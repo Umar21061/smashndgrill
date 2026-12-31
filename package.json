@@ -1,0 +1,1 @@
+{"name":"smashed-n-grill","private":true,"scripts":{"start":"npm run build && npx --yes serve@14 build -l 3000","build":"node build.cjs"}}

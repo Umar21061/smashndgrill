@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smashed’N Grill | Burgers, Deals & Custom Cakes in Renala Khurd</title>
+<meta name="description" content="Order burgers, wraps, chicken platters and family deals in Sahara City, Renala Khurd. Request a custom birthday, wedding or event cake on WhatsApp.">
+<meta name="theme-color" content="#10100f">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head>
+<body id="home">
+<header><div class="wrap row">
+<a class="logo" href="#home"><img width="48" height="48" alt="" src="assets/icon.svg">SMASHED’N <span>GRILL</span></a>
+<nav><a href="#menu">Menu</a><a href="#menu" id="deals">Deals</a><a href="#cakes">Custom Cakes</a><a href="#contact">Contact</a></nav>
+<div class="flex"><a class="call" href="tel:+923142691750"><i data-i="phone"></i>0314 2691750</a><button id="cart" class="btn"><i data-i="bag"></i>My Bag <b>0</b></button><button id="toggle" aria-expanded="false" aria-label="Navigation"><i data-i="menu"></i></button></div>
+</div></header>
+<main>
+<section class="hero"><div id="visual"></div>
+<div class="wrap banner">
+<div class="kicker"><i data-i="pin"></i>Sahara City, Renala Khurd</div>
+<h1>Australian<br><span>Beef Burger</span></h1>
+<p id="desc"></p>
+<div class="flex"><button class="btn" id="order"></button><a class="link" href="#menu" id="more">Explore menu <i data-i="down"></i></a></div>
+<div class="controls flex"><button aria-label="Previous feature" id="prev"><i data-i="arrow"></i></button><button aria-label="Next feature" id="next"><i data-i="arrow"></i></button><div id="steps"></div><small id="position"></small></div>
+</div></section>
+<section id="menu" class="wrap block">
+<div class="row heading"><h2>Our <span>Menu</span></h2><label class="search"><i data-i="search"></i><input type="search" placeholder="Search menu" aria-label="Search menu"></label></div>
+<div id="filters"></div><div id="grid"></div>
+</section>
+<section id="cakes"><div class="wrap block">
+<div class="kicker">Birthdays &amp; events</div><h2>Custom <em>cakes</em></h2>
+<p>Pick a design for inspiration, then tell us how to make it yours.</p>
+<div id="gallery"></div>
+<form id="cakeForm">
+<label>Occasion<select name="Occasion"><option>Birthday</option><option>Nikah / Wedding</option><option>Anniversary</option><option>Bridal shower</option><option>Baby shower</option><option>Other event</option></select></label>
+<label>Event date<input name="Date" type="date" required></label>
+<label>Guests<input name="Guests" type="number" min="1" max="10000" placeholder="e.g. 12" required></label>
+<label>Flavour request<input name="Flavour" placeholder="e.g. Chocolate" maxlength="60"></label>
+<label class="wide">Design &amp; message<input name="Details" maxlength="300" placeholder="Colours, theme, cake size and wording"></label>
+<div class="wide row"><small>Price and availability are confirmed on WhatsApp. You can attach a reference photo in the chat.</small><button class="btn"><i data-i="wa"></i>Request cake quote</button></div>
+</form>
+</div></section>
+</main>
+<footer class="wrap block" id="contact">
+<div class="row"><div><a class="logo" href="#home"><img alt="" src="assets/icon.svg" width="48" height="48">SMASHED’N <span>GRILL</span></a><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Sahara+City+Renala+Khurd+Pakistan" target="_blank" rel="noopener"><i data-i="pin"></i>Sahara City, Renala Khurd ↗︎</a></div>
+<div><a href="tel:+923142691750"><i data-i="phone"></i>0314 2691750</a><a href="https://www.tiktok.com/@smashedngrill" target="_blank" rel="noopener"><i data-i="music"></i>@smashedngrill ↗︎</a></div>
+<a class="btn" href="https://wa.me/923142691750"><i data-i="wa"></i>WhatsApp us</a></div>
+<small>Food and cake images are illustrative. Confirm deal availability and delivery charges before ordering.</small>
+</footer>
+<dialog aria-labelledby="bagTitle"><div class="row"><h2 id="bagTitle">My <span>Bag</span></h2><button class="close" aria-label="Close bag">×</button></div><div id="lines"></div><div id="checkout"><div class="row"><strong>Subtotal</strong><strong id="total"></strong></div>
+<label>Order notes<input id="notes" maxlength="300" placeholder="Special requests or delivery details"></label><p>Send your order on WhatsApp to confirm availability, delivery and final total.</p><a class="btn" id="send"><i data-i="wa"></i>Continue to WhatsApp</a></div><button class="btn" id="browse">Browse menu</button></dialog>
+<div id="toast" role="status"></div>
+</body></html>
